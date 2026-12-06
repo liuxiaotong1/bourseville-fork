@@ -309,7 +309,9 @@ body:has(#ov:not([hidden])) #toasts,body:has(#modal:not([hidden])) #toasts{top:a
 .loading{position:fixed;inset:0;display:grid;place-items:center;font-family:var(--display);font-size:24px;z-index:50;background:#e8dfd1;color:#4a2e12}
 @media (max-width:640px){.portrait{width:72px;height:72px}.nametag{margin-left:70px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#page-test{position:fixed;z-index:60;top:0;left:50%;transform:translateX(-50%);margin:0;padding:2px 12px 3px;background:#1a1a1a;color:#fff;font:800 14px/1.3 system-ui,sans-serif;border-radius:0 0 8px 8px;pointer-events:none;letter-spacing:.04em}
 </style>
+<p id="page-test">test</p>
 
 <div id="world" aria-label="Place de Bourseville">
   <div id="pano">
